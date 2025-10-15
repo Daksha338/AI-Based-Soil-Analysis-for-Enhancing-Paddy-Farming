@@ -58,7 +58,9 @@ const SoilForm = () => {
         <form onSubmit={handleSubmit} className="space-y-6">
           {/* District Select */}
           <div className="flex flex-col">
-            <label className="text-xl font-semibold mb-2 text-green-800">District</label>
+            <label className="text-xl font-semibold mb-2 text-green-800">
+              District
+            </label>
             <select
               value={district}
               onChange={(e) => setDistrict(e.target.value)}
@@ -75,7 +77,9 @@ const SoilForm = () => {
 
           {/* Image Upload */}
           <div className="flex flex-col">
-            <label className="text-xl font-semibold mb-2 text-green-800">Upload Soil Image</label>
+            <label className="text-xl font-semibold mb-2 text-green-800">
+              Upload Soil Image
+            </label>
             <input
               type="file"
               accept="image/*"
@@ -95,7 +99,7 @@ const SoilForm = () => {
           {/* Return to Home Button */}
           <button
             type="button"
-            onClick={() => navigate("/")}
+            onClick={() => navigate("/dashboard")}
             className="w-full bg-gray-300 hover:bg-gray-400 text-gray-800 font-semibold text-2xl py-4 rounded-2xl shadow-lg transition-transform transform hover:scale-105"
           >
             Return to Home

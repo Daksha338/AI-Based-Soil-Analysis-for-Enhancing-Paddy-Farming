@@ -90,7 +90,7 @@ export default function OrganicFarming() {
 
       {/* Return to Home Button */}
       <Link
-        to="/"
+        to="/dashboard"
         className="mt-10 bg-gray-300 hover:bg-gray-400 text-gray-800 font-semibold text-lg px-6 py-3 rounded-2xl shadow-md transition-transform transform hover:scale-105"
       >
         Return to Home

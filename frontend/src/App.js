@@ -1,5 +1,10 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
+import Login from "./pages/Login";
+import Signup from "./pages/Signup";
+import Dashboard from "./pages/Dashboard";
+import Weather from "./pages/Weather";
+
 import SoilForm from "./pages/SoilForm";
 import OrganicFarming from "./pages/OrganicFarming";
 import Jeevamrut from "./pages/organic/Jeevamrut";
@@ -15,6 +20,11 @@ function App() {
     <Router>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/signup" element={<Signup />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/weather" element={<Weather />} />
+
         <Route path="/soilform" element={<SoilForm />} />
         <Route path="/organic" element={<OrganicFarming />} />
         <Route path="/organic/jeevamrut" element={<Jeevamrut />} />

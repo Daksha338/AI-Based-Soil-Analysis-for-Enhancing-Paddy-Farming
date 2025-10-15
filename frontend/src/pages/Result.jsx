@@ -40,9 +40,24 @@ const Result = () => {
       <h2 className="text-2xl font-semibold mb-2">
         District: <span className="text-green-900">{district}</span>
       </h2>
-      <h2 className="text-2xl font-semibold text-green-700 mb-6">
+      <h2 className="text-2xl font-semibold text-green-700 mb-2">
         Predicted Soil Type: {info?.name || prediction}
       </h2>
+
+      {/* Paddy Suitability */}
+      {info?.paddySuitability && (
+        <p
+          className={`text-lg font-medium mb-6 ${
+            info.paddySuitability.startsWith("✅")
+              ? "text-green-700"
+              : info.paddySuitability.startsWith("⚠️")
+              ? "text-yellow-700"
+              : "text-red-700"
+          }`}
+        >
+          {info.paddySuitability}
+        </p>
+      )}
 
       {/* Soil Info Section */}
       {info ? (
@@ -83,16 +98,16 @@ const Result = () => {
       )}
 
       {/* Buttons */}
-      <div className="flex space-x-4 mt-8">
+      <div className="flex flex-col sm:flex-row sm:space-x-4 mt-8 w-full max-w-4xl">
         <button
           onClick={() => navigate("/soilform")}
-          className="px-6 py-3 bg-green-700 text-white rounded-xl hover:bg-green-800 transition"
+          className="w-full sm:w-1/2 px-6 py-4 bg-green-700 text-white font-bold rounded-2xl shadow-lg hover:bg-green-800 transition-transform transform hover:scale-105 mb-4 sm:mb-0"
         >
           Analyze Another
         </button>
         <button
-          onClick={() => navigate("/")}
-          className="px-6 py-3 bg-gray-300 hover:bg-gray-400 text-gray-800 rounded-xl transition"
+          onClick={() => navigate("/dashboard")}
+          className="w-full sm:w-1/2 px-6 py-4 bg-gray-300 hover:bg-gray-400 text-gray-800 font-semibold rounded-2xl shadow-lg transition-transform transform hover:scale-105"
         >
           Return to Home
         </button>

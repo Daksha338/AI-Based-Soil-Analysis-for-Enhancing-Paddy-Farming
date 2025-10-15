@@ -7,8 +7,9 @@ from tensorflow.keras.optimizers import Adam
 # -------------------------
 # 1️⃣ Paths to dataset
 # -------------------------
-train_path = r"C:\Users\Admin\Downloads\soil\Dataset\Train"
-test_path  = r"C:\Users\Admin\Downloads\soil\Dataset\Test"
+train_path = r"C:\Users\boltk\Downloads\soil\Dataset\Train"
+test_path  = r"C:\Users\boltk\Downloads\soil\Dataset\test"
+
 
 print("Train path exists?", os.path.exists(train_path))
 print("Test path exists?", os.path.exists(test_path))
@@ -116,5 +117,5 @@ history = model.fit(
 # -------------------------
 # 🔟 Save trained model
 # -------------------------
-model.save(r"C:\Users\Admin\Desktop\major project\backend\soil_cnn_model.h5")
+model.save(r"C:\Users\boltk\Downloads\AI-based-soil-analysis-in-paddy-farming-main\backend\soil_cnn_model.h5")
 print(" Model trained and saved successfully!")
